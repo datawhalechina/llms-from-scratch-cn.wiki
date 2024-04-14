@@ -3,6 +3,8 @@
 ---
 #### 项目介绍
 
+官方PDF源文件：[Build a Large Language Model (From Scratch).pdf](https://github.com/datawhalechina/llms-from-scratch-cn/files/14969972/Build.a.Large.Language.Model.From.Scratch.pdf)
+
 `rasbt/LLMs-from-scratch`是一个GitHub项目，提供了一套详细的教程，指导如何从头开始实现类似ChatGPT的大型语言模型（LLM）。这个项目包含了创建GPT-like大语言模型所需的所有代码，覆盖了编码、预训练和微调过程。它不仅是《Build a Large Language Model (From Scratch)》一书的官方代码库，还深入解析了LLM的内部工作原理，并提供了逐步的指导。该项目主要用于教育目的，帮助学习者训练和开发小型但功能性的模型，与创建像ChatGPT这样的大型基础模型的方法相似。其简洁易懂的代码，即使只有PyTorch基础，也能完成大模型的构建，并使读者深入理解大型语言模型的工作原理。
 
 ---
@@ -34,3 +36,6 @@
   - 系统化学习：提供了一个系统化的学习路径，从理论基础到实际编码，帮助学习者全面理解LLM。
   - 实践导向：强调实践，让学习者通过实际操作来掌握LLM的开发和训练。
   - 深入浅出：以清晰的语言、图表和示例来解释复杂的概念，使得非专业背景的学习者也能较好地理解。
+
+注：本项目已获得作者官方授权。
+
