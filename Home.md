@@ -6,7 +6,9 @@
 
 
 官方PDF源文件：
-[Build a Large Language Model (From Scratch) (Sebastian Raschka) (Z-Library).pdf](https://github.com/datawhalechina/llms-from-scratch-cn/files/15056705/Build.a.Large.Language.Model.From.Scratch.Sebastian.Raschka.Z-Library.pdf)
+[Build a Large Language Model (From Scratch) (Sebastian Raschka).pdf](https://github.com/datawhalechina/llms-from-scratch-cn/files/15056719/Build.a.Large.Language.Model.From.Scratch.Sebastian.Raschka.pdf)
+
+
 
 
 
