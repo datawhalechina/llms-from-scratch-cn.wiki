@@ -4,9 +4,10 @@
 #### 项目介绍
 
 
-官方在线原书链接：https://livebook.manning.com/book/build-a-large-language-model-from-scratch/chapter-1/v-6/
 
-官方PDF源文件：[Build a Large Language Model (From Scratch).pdf](https://github.com/datawhalechina/llms-from-scratch-cn/files/14969972/Build.a.Large.Language.Model.From.Scratch.pdf)
+官方PDF源文件：
+[Build a Large Language Model (From Scratch) (Sebastian Raschka) (Z-Library).pdf](https://github.com/datawhalechina/llms-from-scratch-cn/files/15056705/Build.a.Large.Language.Model.From.Scratch.Sebastian.Raschka.Z-Library.pdf)
+
 
 
 
